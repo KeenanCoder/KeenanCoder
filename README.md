@@ -22,7 +22,7 @@
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Product-minded developer · C++</p></td>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Product-minded developer · Java and JavaScript</p></td>
 <td width="33%" valign="top"><h3>Public proof</h3><p>8 repositories · 0 stars</p></td>
 <td width="33%" valign="top"><h3>Momentum</h3><p>51 contributions · 12 active days</p></td>
 </tr>
@@ -84,7 +84,7 @@
 
 <table width="100%">
 <tr>
-<td width="100%" align="center"><strong>C++</strong><br /><sub>100% of public code</sub></td>
+<td width="100%" align="center"><strong>Java | JavaScript</strong><br /><sub>100% of public code</sub></td>
 </tr>
 </table>
 
